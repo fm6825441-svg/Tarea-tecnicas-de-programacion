@@ -1,2 +1,3 @@
 # Tarea-tecnicas-de-programacion
-Deberes y talleres en Java de la materia tecnicas de progrmacion
+Deber de Tecnicas de programacion, de netbeans usando Java
+Joe Miller Medina Gaona
